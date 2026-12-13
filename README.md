@@ -18,8 +18,8 @@
   <table>
     <tr>
       <td align="center">
-        <a href="https://github.com/lamar101214">
-          <img src="https://github.com/lamar101214.png" width="100px;" alt="Laurenz Marion S. Talabucon"/><br />
+        <a href="https://github.com/lamarskiiiii">
+          <img src="https://github.com/lamarskiiiii.png" width="100px;" alt="Laurenz Marion S. Talabucon"/><br />
           <sub><b>@lamarskiiiii</b></sub>
         </a>
       </td>
@@ -30,9 +30,9 @@
         </a>
       </td>
       <td align="center">
-        <a href="https://github.com/ejley02">
-          <img src="https://github.com/ejley02.png" width="100px;" alt="ejley02"/><br />
-          <sub><b>@ejley02</b></sub>
+        <a href="https://github.com/eljey02">
+          <img src="https://github.com/eljey02.png" width="100px;" alt="eljey02"/><br />
+          <sub><b>@eljey02</b></sub>
         </a>
       </td>
     </tr>
@@ -56,3 +56,6 @@
 ### Prerequisites
 - **Java Development Kit (JDK 17 or later)**
 - **Java IDE** (NetBeans, Eclipse, IntelliJ IDEA, or Visual Studio Code with the Extension Pack for Java)
+
+### Local Setup
+
