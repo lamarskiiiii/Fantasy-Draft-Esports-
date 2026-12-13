@@ -18,8 +18,8 @@
   <table>
     <tr>
       <td align="center">
-        <a href="https://github.com/lamarskiiiii">
-          <img src="https://github.com/lamarskiiiii.png" width="100px;" alt="Laurenz Marion S. Talabucon"/><br />
+        <a href="https://github.com/lamar101214">
+          <img src="https://github.com/lamar101214.png" width="100px;" alt="Laurenz Marion S. Talabucon"/><br />
           <sub><b>@lamarskiiiii</b></sub>
         </a>
       </td>
