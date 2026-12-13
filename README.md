@@ -18,8 +18,8 @@
   <table>
     <tr>
       <td align="center">
-        <a href="https://github.com/lamar101214">
-          <img src="https://github.com/lamar101214.png" width="100px;" alt="Laurenz Marion S. Talabucon"/><br />
+        <a href="https://github.com/lamarskiiiii">
+          <img src="https://github.com/lamarskiiiii.png" width="100px;" alt="Laurenz Marion S. Talabucon"/><br />
           <sub><b>@lamarskiiiii</b></sub>
         </a>
       </td>
@@ -35,14 +35,16 @@
           <sub><b>@eljey02</b></sub>
         </a>
       </td>
+      <td align="center">
+        <a href="https://github.com/pachecodotcom">
+          <img src="https://github.com/pachecodotcom.png" width="100px;" alt="pachecodotcom"/><br />
+          <sub><b>@pachecodotcom</b></sub>
+        </a>
+      </td>
     </tr>
   </table>
-  <p>Developed by a three-member BSIT development team at STI College Balagtas.</p>
+  <p>Developed by a four-member BSIT development team at STI College Balagtas.</p>
 </div>
-
-## Project Context
-
-**Bachelor of Science in Information Technology** — Developed at STI College Balagtas.
 
 ## Core Features
 
