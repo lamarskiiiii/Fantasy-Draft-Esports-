@@ -56,10 +56,3 @@
 ### Prerequisites
 - **Java Development Kit (JDK 17 or later)**
 - **Java IDE** (NetBeans, Eclipse, IntelliJ IDEA, or Visual Studio Code with the Extension Pack for Java)
-
-### Local Setup
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/lamarskiiiii/Fantasy-Draft-Esports-.git](https://github.com/lamarskiiiii/Fantasy-Draft-Esports-.git)
-   cd Fantasy-Draft-Esports-
